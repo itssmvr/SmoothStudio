@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "days": [
+    {
+      "version": 1,
+      "day": {
+        "id": "world-hindi-day",
+        "name": "World Hindi Day",
+        "hindiName": "विश्व हिंदी दिवस",
+        "icon": "textformat",
+        "theme": "culture",
+        "rule": { "type": "fixed", "month": 1, "day": 10 },
+        "greeting": "Happy World Hindi Day",
+        "hindiGreeting": "विश्व हिंदी दिवस की शुभकामनाएँ",
+        "lines": [
+          "Hindi Connects Hearts Across the World",
+          "Our Language, Our Pride",
+          "Warm Wishes from Our School"
+        ]
+      }
+    }
+  ]
+}

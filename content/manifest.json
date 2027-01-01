@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "templates": {
+    "file": "templates.json",
+    "sha256": "1719b3b47ec50561daffa2fbb8545c59b08704c51c9c719125f9c2cea866a5a5",
+    "size": 906,
+    "version": 1
+  },
+  "specialDays": {
+    "file": "special-days.json",
+    "sha256": "0715876a0d4d07a4f249deba185ecc1f8daaa460bd4f8fdfb815969d3d603698",
+    "size": 666,
+    "version": 1
+  },
+  "tunes": []
+}

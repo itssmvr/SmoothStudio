@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "version": 1,
+      "template": {
+        "id": "ota-swachh-school-drive",
+        "name": "Swachh School Drive",
+        "subtitle": "Cleanliness drive • New online template",
+        "hindiHeadline": "स्वच्छ विद्यालय अभियान",
+        "headline": "Swachh School, Sundar School",
+        "sceneLines": [
+          "Clean Campus, Healthy Students",
+          "Use Dustbins, Keep Classes Neat",
+          "Plant Trees, Save Water",
+          "Together We Keep Our School Shining"
+        ],
+        "group": "School Events",
+        "isBirthday": false,
+        "icon": "leaf.fill",
+        "colorAHex": "0B5D3B",
+        "colorBHex": "2E9E5B",
+        "designVariantRaw": "wave-modern",
+        "footerStyleNumber": 1,
+        "musicTrackID": "rise-and-shine",
+        "createdAt": 820454400
+      }
+    }
+  ]
+}
