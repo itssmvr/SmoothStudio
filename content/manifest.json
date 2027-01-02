@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 5,
+  "contentVersion": 6,
   "templates": {
     "file": "templates.json",
     "sha256": "1719b3b47ec50561daffa2fbb8545c59b08704c51c9c719125f9c2cea866a5a5",
@@ -109,18 +109,6 @@
       "icon": "music.note",
       "bpm": 136,
       "group": "Birthday Party"
-    },
-    {
-      "id": "festive-v2",
-      "title": "Festive Bells Premium",
-      "file": "tunes/festive-v2.m4a",
-      "sha256": "c66a8bb7247de5dbf99e32dd6c330c8f596f2852728f46c27d3f4407b9f31414",
-      "size": 1058757,
-      "version": 3,
-      "mood": "Famous-style original song, royalty-free",
-      "icon": "music.note",
-      "bpm": 112,
-      "group": "Festive"
     },
     {
       "id": "diwali-glow-v2",
