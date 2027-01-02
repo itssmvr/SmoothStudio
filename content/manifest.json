@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "contentVersion": 8,
+ "contentVersion": 10,
  "templates": {
   "file": "templates.json",
-  "sha256": "e8639627185e505f92e81e26039aa377d98d00a4c93ab655095abe5d0f92d4a1",
-  "size": 99759,
-  "version": 2
+  "sha256": "8fee8a53099dd2d1d62c516173f373c94fb183baa9c99ec42c7055ef428dafff",
+  "size": 21589,
+  "version": 4
  },
  "specialDays": {
   "file": "special-days.json",
@@ -902,5 +902,6 @@
    "bpm": 66,
    "group": "Calm & Wishes"
   }
- ]
+ ],
+ "generatedAt": "2027-01-02T07:32:58Z"
 }
