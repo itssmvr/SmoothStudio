@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "templates": {
     "file": "templates.json",
-    "sha256": "1719b3b47ec50561daffa2fbb8545c59b08704c51c9c719125f9c2cea866a5a5",
-    "size": 906,
+    "sha256": "4375dff82e4b4a8f1d19aff8629f4120247548ec1d9082e76c82c9ae881f6298",
+    "size": 909,
     "version": 1
   },
   "specialDays": {
