@@ -1,30 +1,3592 @@
 {
-  "schemaVersion": 1,
-  "templates": [
-    {
-      "version": 1,
-      "template": {
-        "id": "ota-swachh-school-drive",
-        "name": "Swachh School Drive",
-        "subtitle": "Cleanliness drive • New online template",
-        "hindiHeadline": "स्वच्छ विद्यालय अभियान",
-        "headline": "Swachh School, Sundar School",
-        "sceneLines": [
-          "Clean Campus, Healthy Students",
-          "Use Dustbins, Keep Classes Neat",
-          "Plant Trees, Save Water",
-          "Together We Keep Our School Shining"
-        ],
-        "group": "School Events",
-        "isBirthday": false,
-        "icon": "leaf.fill",
-        "colorAHex": "0B5D3B",
-        "colorBHex": "2E9E5B",
-        "designVariantRaw": "wave-modern",
-        "footerStyleNumber": 1,
-        "musicTrackID": "rise-and-shine-v2",
-        "createdAt": 820454400
-      }
-    }
-  ]
+ "schemaVersion": 1,
+ "templates": [
+  {
+   "version": 2,
+   "template": {
+    "id": "admission",
+    "name": "Admission Open",
+    "subtitle": "New session admissions promo",
+    "hindiHeadline": "",
+    "headline": "Admissions Open 2027–28",
+    "sceneLines": [
+     "Play Group to Class 12",
+     "Smart Classes & Activity-Based Learning",
+     "Safe Campus • Experienced Faculty",
+     "Limited Seats — Apply Today!"
+    ],
+    "group": "Admission",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "annualday",
+    "name": "Annual Day",
+    "subtitle": "School function highlights",
+    "hindiHeadline": "",
+    "headline": "Annual Day Celebration",
+    "sceneLines": [
+     "A Day Full of Talent & Joy",
+     "Dance • Music • Drama",
+     "Our Stars Shine Bright",
+     "Thank You, Parents & Teachers!"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "0B3D91",
+    "colorBHex": "8A6508",
+    "sceneCount": 6
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "sportsday",
+    "name": "Sports Day",
+    "subtitle": "Games, races and winners",
+    "hindiHeadline": "",
+    "headline": "Annual Sports Day",
+    "sceneLines": [
+     "Run • Jump • Win",
+     "Team Spirit at Its Best",
+     "Champions in the Making",
+     "Congratulations to All Winners!"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "1464C8",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "toppers",
+    "name": "Result & Toppers",
+    "subtitle": "Board results celebration",
+    "hindiHeadline": "",
+    "headline": "100% Board Result!",
+    "sceneLines": [
+     "Congratulations, Toppers!",
+     "Hard Work Pays Off",
+     "Proud Moment for Our School",
+     "Admissions Open — Join the Winners"
+    ],
+    "group": "Results",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "8A6508",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "monthly-toppers",
+    "name": "Monthly Test Toppers",
+    "subtitle": "1st, 2nd & 3rd rank podium video",
+    "hindiHeadline": "",
+    "headline": "Monthly Test Toppers",
+    "sceneLines": [
+     "Congratulations, Champions!",
+     "बधाई हो, हमारे सितारों!",
+     "Hard Work Always Shines",
+     "Proud Moment for Our School"
+    ],
+    "group": "Results",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "8A6508",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "teachersday",
+    "name": "Teachers' Day",
+    "subtitle": "Thank-you wishes for teachers",
+    "hindiHeadline": "",
+    "headline": "Happy Teachers' Day",
+    "sceneLines": [
+     "Thank You for Guiding Us",
+     "You Inspire Every Day",
+     "With Love & Respect",
+     "From All Your Students"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "heart.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "nationalday",
+    "name": "Independence / Republic Day",
+    "subtitle": "15 August & 26 January wishes",
+    "hindiHeadline": "",
+    "headline": "Happy Independence Day",
+    "sceneLines": [
+     "Proud to Be Indian",
+     "Jai Hind!",
+     "Celebrating Freedom & Unity",
+     "Vande Mataram"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "flag.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "festival",
+    "name": "Festival Wishes",
+    "subtitle": "Diwali, Holi, Eid, Christmas…",
+    "hindiHeadline": "",
+    "headline": "Happy Diwali",
+    "sceneLines": [
+     "Wishing You Light & Happiness",
+     "May Your Life Shine Bright",
+     "Warm Wishes from Our Family",
+     "Stay Safe, Celebrate Together"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "lamp.desk.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "8A6508",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "campus",
+    "name": "Campus Tour",
+    "subtitle": "Facilities and infrastructure",
+    "hindiHeadline": "",
+    "headline": "Welcome to Our Campus",
+    "sceneLines": [
+     "Smart Classrooms",
+     "Science & Computer Labs",
+     "Library • Sports Ground • CCTV Campus",
+     "Visit Us Today!"
+    ],
+    "group": "Admission",
+    "isBirthday": false,
+    "icon": "building.columns.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "examwishes",
+    "name": "Exam Wishes",
+    "subtitle": "Best of luck for students",
+    "hindiHeadline": "",
+    "headline": "Best of Luck!",
+    "sceneLines": [
+     "You Have Prepared Well",
+     "Stay Calm, Stay Confident",
+     "Believe in Yourself",
+     "All the Best for Your Exams!"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "pencil.and.ruler.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "1464C8",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "farewell",
+    "name": "Farewell",
+    "subtitle": "Goodbye wishes for seniors",
+    "hindiHeadline": "",
+    "headline": "Farewell, Dear Seniors",
+    "sceneLines": [
+     "Memories We Will Cherish",
+     "Wishing You a Bright Future",
+     "Once a Student, Always Family",
+     "Good Luck for the Journey Ahead!"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "hand.wave.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "science-exhibition",
+    "name": "Science Exhibition",
+    "subtitle": "Young scientists & working models",
+    "hindiHeadline": "विज्ञान प्रदर्शनी",
+    "headline": "Science Exhibition",
+    "sceneLines": [
+     "विज्ञान प्रदर्शनी में आपका स्वागत है",
+     "Young Minds, Big Innovations",
+     "Working Models by Our Students",
+     "Curiosity Today, Discovery Tomorrow"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "flask.fill",
+    "colorAHex": "00738C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "art-exhibition",
+    "name": "Art & Craft Exhibition",
+    "subtitle": "Colours, creativity & craft work",
+    "hindiHeadline": "कला प्रदर्शनी",
+    "headline": "Art & Craft Exhibition",
+    "sceneLines": [
+     "कला प्रदर्शनी — रंगों की दुनिया",
+     "Creativity in Every Corner",
+     "Handmade with Love by Students",
+     "Come, See & Appreciate"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "D95926",
+    "colorBHex": "8C33BF",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ptm",
+    "name": "Parent Teacher Meeting",
+    "subtitle": "PTM invitation for parents",
+    "hindiHeadline": "अभिभावक बैठक",
+    "headline": "Parent Teacher Meeting",
+    "sceneLines": [
+     "अभिभावक-शिक्षक बैठक में आपका स्वागत है",
+     "Together for Your Child's Progress",
+     "Discuss • Understand • Grow",
+     "Your Presence Matters"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "person.2.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "prize-distribution",
+    "name": "Prize Distribution",
+    "subtitle": "Awards & honour ceremony",
+    "hindiHeadline": "पुरस्कार समारोह",
+    "headline": "Prize Distribution Ceremony",
+    "sceneLines": [
+     "पुरस्कार वितरण समारोह",
+     "Honouring Hard Work & Talent",
+     "Congratulations to All Winners!",
+     "Proud Moment for Our School"
+    ],
+    "group": "Results",
+    "isBirthday": false,
+    "icon": "rosette",
+    "colorAHex": "8A6508",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "scholarship",
+    "name": "Scholarship Announcement",
+    "subtitle": "Merit scholarship for toppers",
+    "hindiHeadline": "छात्रवृत्ति घोषणा",
+    "headline": "Scholarship Announcement",
+    "sceneLines": [
+     "मेधावी छात्रों के लिए छात्रवृत्ति",
+     "Merit Scholarship for Toppers",
+     "Your Hard Work Deserves Reward",
+     "Apply Now — Limited Seats"
+    ],
+    "group": "Admission",
+    "isBirthday": false,
+    "icon": "scroll.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "new-session",
+    "name": "New Session Welcome",
+    "subtitle": "Welcome back, new academic year",
+    "hindiHeadline": "नया सत्र, नई शुरुआत",
+    "headline": "Welcome to the New Session",
+    "sceneLines": [
+     "नए सत्र में आपका स्वागत है",
+     "New Year, New Dreams, New Goals",
+     "Books Ready, Smiles Ready!",
+     "Let the Learning Begin"
+    ],
+    "group": "Admission",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "F28C1A",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "first-day",
+    "name": "First Day of School",
+    "subtitle": "Tiny tots' first day memories",
+    "hindiHeadline": "स्कूल का पहला दिन",
+    "headline": "My First Day of School",
+    "sceneLines": [
+     "स्कूल का पहला दिन",
+     "New Bag, New Friends, New Smile",
+     "Small Steps, Big Dreams",
+     "Welcome, Little Stars!"
+    ],
+    "group": "Admission",
+    "isBirthday": false,
+    "icon": "backpack.fill",
+    "colorAHex": "1AB2CC",
+    "colorBHex": "F29926",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "graduation",
+    "name": "Graduation Day",
+    "subtitle": "Convocation & passing-out ceremony",
+    "hindiHeadline": "दीक्षांत समारोह",
+    "headline": "Graduation Day",
+    "sceneLines": [
+     "दीक्षांत समारोह — बधाई हो!",
+     "Caps Off to Our Graduates",
+     "The Future is Yours",
+     "Once a Student, Always Family"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "14142E",
+    "colorBHex": "8A6508",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "picnic",
+    "name": "School Picnic / Trip",
+    "subtitle": "Educational tour & picnic fun",
+    "hindiHeadline": "शैक्षणिक भ्रमण",
+    "headline": "School Picnic Day",
+    "sceneLines": [
+     "शैक्षणिक भ्रमण — मस्ती और सीख",
+     "Fun, Friends & Fresh Air",
+     "Learning Beyond the Classroom",
+     "Memories for a Lifetime"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "tent.fill",
+    "colorAHex": "1AA666",
+    "colorBHex": "008CBF",
+    "sceneCount": 6
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "yoga-day",
+    "name": "Yoga Day",
+    "subtitle": "International Yoga Day celebration",
+    "hindiHeadline": "योग दिवस",
+    "headline": "International Yoga Day",
+    "sceneLines": [
+     "योग दिवस की शुभकामनाएँ",
+     "Yoga for Health & Peace",
+     "Breathe In, Breathe Out, Smile",
+     "Healthy Body, Happy Mind"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "figure.mind.and.body",
+    "colorAHex": "008073",
+    "colorBHex": "F29926",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "plantation",
+    "name": "Tree Plantation",
+    "subtitle": "Environment & plantation drive",
+    "hindiHeadline": "वृक्षारोपण",
+    "headline": "Tree Plantation Drive",
+    "sceneLines": [
+     "वृक्षारोपण — हरियाली ही जीवन है",
+     "Plant a Tree, Breathe Free",
+     "Green Campus, Clean Future",
+     "Save Nature, Save Future"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "tree.fill",
+    "colorAHex": "055940",
+    "colorBHex": "33B259",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "book-fair",
+    "name": "Reading Week / Book Fair",
+    "subtitle": "Books, stories & reading habit",
+    "hindiHeadline": "पुस्तक मेला",
+    "headline": "Reading Week & Book Fair",
+    "sceneLines": [
+     "पुस्तक मेला — किताबें हमारी दोस्त",
+     "Read More, Grow More",
+     "Stories That Inspire",
+     "A Book a Day Keeps Boredom Away"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "books.vertical.fill",
+    "colorAHex": "733399",
+    "colorBHex": "0B3D91",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "maths-week",
+    "name": "Maths Week",
+    "subtitle": "Numbers, puzzles & maths fun",
+    "hindiHeadline": "गणित सप्ताह",
+    "headline": "Maths Week Celebration",
+    "sceneLines": [
+     "गणित सप्ताह — अंकों का जादू",
+     "Maths is Fun, Maths is Magic",
+     "Puzzles • Quiz • Activities",
+     "Numbers Make Us Smarter"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "function",
+    "colorAHex": "0B3D91",
+    "colorBHex": "00A6B2",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "hindi-diwas",
+    "name": "Hindi Diwas",
+    "subtitle": "14 September Hindi celebration",
+    "hindiHeadline": "हिंदी दिवस",
+    "headline": "Hindi Diwas",
+    "sceneLines": [
+     "हिंदी दिवस की हार्दिक शुभकामनाएँ",
+     "हिंदी हमारी पहचान है",
+     "कविता • निबंध • भाषण प्रतियोगिता",
+     "मातृभाषा का सम्मान करें"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "character.book.closed.fill",
+    "colorAHex": "D9591A",
+    "colorBHex": "8A6508",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "childrens-day",
+    "name": "Children's Day",
+    "subtitle": "14 November, Bal Diwas fun",
+    "hindiHeadline": "बाल दिवस",
+    "headline": "Happy Children's Day",
+    "sceneLines": [
+     "बाल दिवस की शुभकामनाएँ",
+     "Every Child is a Star",
+     "Fun, Games & Lots of Smiles",
+     "Childhood is the Best Season"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "teddybear.fill",
+    "colorAHex": "F27326",
+    "colorBHex": "E6408C",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "grandparents-day",
+    "name": "Grandparents' Day",
+    "subtitle": "Love & respect for dada-dadi, nana-nani",
+    "hindiHeadline": "दादा-दादी दिवस",
+    "headline": "Happy Grandparents' Day",
+    "sceneLines": [
+     "दादा-दादी, नाना-नानी को प्रणाम",
+     "Your Blessings are Our Strength",
+     "Stories, Love & Warm Hugs",
+     "Thank You for Everything"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "heart.circle.fill",
+    "colorAHex": "BF4C73",
+    "colorBHex": "8C4CD9",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "parents-day",
+    "name": "Mother's / Father's Day",
+    "subtitle": "Thank-you wishes for parents",
+    "hindiHeadline": "माता-पिता दिवस",
+    "headline": "Happy Mother's Day",
+    "sceneLines": [
+     "माँ-पिता को सादर प्रणाम",
+     "You are Our First Teachers",
+     "Thank You for Every Sacrifice",
+     "With Love & Respect, Always"
+    ],
+    "group": "Greetings",
+    "isBirthday": false,
+    "icon": "heart.fill",
+    "colorAHex": "E64C80",
+    "colorBHex": "0B3D91",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "raksha-bandhan",
+    "name": "Raksha Bandhan",
+    "subtitle": "Brother-sister bond celebration",
+    "hindiHeadline": "रक्षाबंधन",
+    "headline": "Happy Raksha Bandhan",
+    "sceneLines": [
+     "रक्षाबंधन की हार्दिक शुभकामनाएँ",
+     "A Thread of Love & Protection",
+     "Brother-Sister Bond Forever",
+     "Warm Wishes from Our School"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "hands.sparkles.fill",
+    "colorAHex": "D93366",
+    "colorBHex": "8A6508",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "janmashtami",
+    "name": "Janmashtami",
+    "subtitle": "Shri Krishna janmotsav wishes",
+    "hindiHeadline": "जन्माष्टमी",
+    "headline": "Happy Janmashtami",
+    "sceneLines": [
+     "जन्माष्टमी की हार्दिक शुभकामनाएँ",
+     "जय श्री कृष्णा",
+     "May Kanha Bless Every Home",
+     "Natkhat Nandlal ki Jai"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "moon.stars.fill",
+    "colorAHex": "1A268C",
+    "colorBHex": "D98C1A",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "diwali",
+    "name": "Diwali",
+    "subtitle": "Deepawali wishes & celebration",
+    "hindiHeadline": "दीपावली",
+    "headline": "Happy Diwali",
+    "sceneLines": [
+     "दीपावली की हार्दिक शुभकामनाएँ",
+     "May Your Life Shine Like Diyas",
+     "Light, Happiness & Prosperity",
+     "Safe & Green Diwali to All"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "flame.fill",
+    "colorAHex": "8C2673",
+    "colorBHex": "F28C1A",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "holi",
+    "name": "Holi",
+    "subtitle": "Festival of colours wishes",
+    "hindiHeadline": "होली",
+    "headline": "Happy Holi",
+    "sceneLines": [
+     "होली की हार्दिक शुभकामनाएँ",
+     "Colours of Joy in Every Heart",
+     "Bura Na Mano, Holi Hai!",
+     "Safe & Colourful Holi to All"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "drop.fill",
+    "colorAHex": "E6408C",
+    "colorBHex": "26B273",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "eid",
+    "name": "Eid",
+    "subtitle": "Eid Mubarak wishes",
+    "hindiHeadline": "ईद मुबारक",
+    "headline": "Eid Mubarak",
+    "sceneLines": [
+     "ईद मुबारक — हार्दिक शुभकामनाएँ",
+     "Peace, Love & Togetherness",
+     "May Allah Bless Every Family",
+     "Warm Wishes from Our School"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "moon.fill",
+    "colorAHex": "05664C",
+    "colorBHex": "8A6508",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "christmas",
+    "name": "Christmas",
+    "subtitle": "Christmas & winter wishes",
+    "hindiHeadline": "क्रिसमस",
+    "headline": "Merry Christmas",
+    "sceneLines": [
+     "क्रिसमस की हार्दिक शुभकामनाएँ",
+     "Joy, Peace & Goodwill to All",
+     "Santa is Coming to School!",
+     "Warm Wishes from Our Family"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "gift.fill",
+    "colorAHex": "A61426",
+    "colorBHex": "0D7340",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "new-year",
+    "name": "New Year",
+    "subtitle": "New Year wishes & resolutions",
+    "hindiHeadline": "नव वर्ष",
+    "headline": "Happy New Year",
+    "sceneLines": [
+     "नव वर्ष की हार्दिक शुभकामनाएँ",
+     "New Year, New Hopes, New Success",
+     "May Every Dream Come True",
+     "Warm Wishes from Our School"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "party.popper.fill",
+    "colorAHex": "4026B2",
+    "colorBHex": "E6731A",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "lohri-sankranti",
+    "name": "Lohri / Makar Sankranti",
+    "subtitle": "Harvest festival wishes",
+    "hindiHeadline": "लोहड़ी • संक्रांति",
+    "headline": "Happy Lohri & Makar Sankranti",
+    "sceneLines": [
+     "लोहड़ी व मकर संक्रांति की शुभकामनाएँ",
+     "तिल-गुड़ घ्या, गोड गोड बोला",
+     "Harvest of Happiness for All",
+     "Warm Wishes from Our School"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "sun.max.fill",
+    "colorAHex": "D9660D",
+    "colorBHex": "F2BF26",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "basant-panchami",
+    "name": "Basant Panchami",
+    "subtitle": "Maa Saraswati puja & spring wishes",
+    "hindiHeadline": "बसंत पंचमी",
+    "headline": "Happy Basant Panchami",
+    "sceneLines": [
+     "बसंत पंचमी की हार्दिक शुभकामनाएँ",
+     "माँ सरस्वती की कृपा बनी रहे",
+     "Yellow Flowers, New Beginnings",
+     "Vidya, Buddhi & Success to All"
+    ],
+    "group": "Festival",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "F2BF1A",
+    "colorBHex": "F28C26",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-cinematic",
+    "name": "Cinematic School Promo",
+    "subtitle": "Dark film look, light streaks, big type",
+    "hindiHeadline": "भविष्य यहीं से शुरू",
+    "headline": "Where Futures Begin",
+    "sceneLines": [
+     "भविष्य यहीं से शुरू होता है",
+     "Learn • Grow • Achieve",
+     "Admissions Open 2027–28",
+     "Join the Journey"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "film.fill",
+    "colorAHex": "050814",
+    "colorBHex": "0D1F47",
+    "sceneCount": 6,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-corporate",
+    "name": "Modern Corporate Promo",
+    "subtitle": "Clean white-blue, sliding panels",
+    "hindiHeadline": "शिक्षा में उत्कृष्टता",
+    "headline": "Excellence in Education",
+    "sceneLines": [
+     "शिक्षा में उत्कृष्टता",
+     "Smart Classes • Expert Faculty",
+     "Results That Speak",
+     "Admissions Open — Apply Today"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "briefcase.fill",
+    "colorAHex": "FCFCFF",
+    "colorBHex": "D1E3FA",
+    "sceneCount": 5,
+    "musicTrackID": "dream-big"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-kids",
+    "name": "Kids Colour Promo",
+    "subtitle": "Bright shapes, bouncing fun type",
+    "hindiHeadline": "खेल-खेल में सीखना",
+    "headline": "Learning is Fun!",
+    "sceneLines": [
+     "खेल-खेल में सीखना",
+     "Play • Learn • Shine",
+     "Admissions Open for Little Stars",
+     "Come, Join the Fun!"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "00B2D9",
+    "colorBHex": "FA8C1A",
+    "sceneCount": 6,
+    "musicTrackID": "kids-dance"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-elegant",
+    "name": "Elegant Gold Promo",
+    "subtitle": "Charcoal & champagne gold, premium",
+    "hindiHeadline": "उत्कृष्टता की परंपरा",
+    "headline": "A Legacy of Excellence",
+    "sceneLines": [
+     "उत्कृष्टता की परंपरा",
+     "Tradition • Values • Success",
+     "Admissions Open 2027–28",
+     "Be Part of the Legacy"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "crown.fill",
+    "colorAHex": "17120D",
+    "colorBHex": "473314",
+    "sceneCount": 5,
+    "musicTrackID": "grand-entry"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-sports",
+    "name": "Dynamic Sports Promo",
+    "subtitle": "Diagonal cuts, speed & energy",
+    "hindiHeadline": "चैंपियन यहीं बनते हैं",
+    "headline": "Champions Are Made Here",
+    "sceneLines": [
+     "चैंपियन यहीं बनते हैं",
+     "Run Faster • Aim Higher",
+     "Sports • Discipline • Victory",
+     "Admissions Open — Join the Team"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "bolt.fill",
+    "colorAHex": "0A0F1A",
+    "colorBHex": "1A384C",
+    "sceneCount": 6,
+    "musicTrackID": "race-to-win"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "promo-swiss",
+    "name": "Minimal Swiss Promo",
+    "subtitle": "Swiss grid, bold type, red accent",
+    "hindiHeadline": "शिक्षा, सरल और श्रेष्ठ",
+    "headline": "Education, Perfected",
+    "sceneLines": [
+     "शिक्षा, सरल और श्रेष्ठ",
+     "Focus • Discipline • Results",
+     "Admissions Open 2027–28",
+     "Apply Today"
+    ],
+    "group": "Premium Promo",
+    "isBirthday": false,
+    "icon": "square.grid.3x3.fill",
+    "colorAHex": "FCFCFA",
+    "colorBHex": "EDEDEB",
+    "sceneCount": 5,
+    "musicTrackID": "never-give-up"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-lesson-intro",
+    "name": "Lesson Intro",
+    "subtitle": "Start any class topic with energy",
+    "hindiHeadline": "आज का पाठ",
+    "headline": "Today's Lesson",
+    "sceneLines": [
+     "आज का पाठ शुरू करते हैं!",
+     "Listen • Think • Ask Questions",
+     "New Topic, New Discovery",
+     "Ready, Young Learners?"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "book.fill",
+    "colorAHex": "FAF2D6",
+    "colorBHex": "B8EBDB",
+    "sceneCount": 5,
+    "musicTrackID": "story-time"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-topic-explainer",
+    "name": "Topic Explainer",
+    "subtitle": "Explain a concept step by step",
+    "hindiHeadline": "आसान भाषा में समझें",
+    "headline": "Let's Understand It!",
+    "sceneLines": [
+     "आइए, आसान भाषा में समझें",
+     "Step 1 • Step 2 • Step 3",
+     "Example Se Samjho, Yaad Rakho",
+     "Now Try It Yourself!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "lightbulb.fill",
+    "colorAHex": "DBF0FF",
+    "colorBHex": "FAE0F5",
+    "sceneCount": 6,
+    "musicTrackID": "never-give-up"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-word-of-day",
+    "name": "Word of the Day",
+    "subtitle": "Daily English/Hindi vocabulary",
+    "hindiHeadline": "आज का शब्द",
+    "headline": "Word of the Day",
+    "sceneLines": [
+     "आज का नया शब्द",
+     "Meaning • Example • Sentence",
+     "Roz Ek Shabd, Roz Aage Badho",
+     "Use It in Your Sentence!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "text.book.closed.fill",
+    "colorAHex": "FFE6C7",
+    "colorBHex": "D1E6FF",
+    "sceneCount": 4,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-gk-quiz",
+    "name": "GK Quiz",
+    "subtitle": "Fun general-knowledge questions",
+    "hindiHeadline": "सामान्य ज्ञान प्रश्न",
+    "headline": "GK Quiz Time!",
+    "sceneLines": [
+     "सवाल का जवाब सोचो!",
+     "A • B • C • D — Kaunsa Sahi?",
+     "Answer Neeche Diya Hai",
+     "Kitne Sahi Hue? Batao!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "questionmark.circle.fill",
+    "colorAHex": "D6F5E0",
+    "colorBHex": "FFEBB8",
+    "sceneCount": 5,
+    "musicTrackID": "kids-dance"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-maths-trick",
+    "name": "Maths Trick",
+    "subtitle": "Fast calculation shortcuts",
+    "hindiHeadline": "गणित की ट्रिक",
+    "headline": "Maths Trick of the Day",
+    "sceneLines": [
+     "गणित की आसान ट्रिक!",
+     "Seconds Mein Jawab Nikalo",
+     "Practice Karo, Expert Bano",
+     "Maths Hai Mazedaar!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "function",
+    "colorAHex": "E0E6FF",
+    "colorBHex": "FADBCC",
+    "sceneCount": 5,
+    "musicTrackID": "dream-big"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-science-fact",
+    "name": "Science Fact",
+    "subtitle": "Amazing daily science wonders",
+    "hindiHeadline": "विज्ञान तथ्य",
+    "headline": "Science Fact of the Day",
+    "sceneLines": [
+     "आज का विज्ञान तथ्य!",
+     "Kya Aap Jaante The?",
+     "Science Har Jagah Hai",
+     "Sochho, Samjho, Khojo!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "atom",
+    "colorAHex": "CCF2FA",
+    "colorBHex": "E0DBFF",
+    "sceneCount": 5,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-homework",
+    "name": "Homework Reminder",
+    "subtitle": "Daily homework for students",
+    "hindiHeadline": "आज का गृहकार्य",
+    "headline": "Today's Homework",
+    "sceneLines": [
+     "आज का गृहकार्य",
+     "Copy Mein Saaf-Saaf Likho",
+     "Kal School Mein Dikhana Hai",
+     "All the Best, Students!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "pencil.and.list.clipboard",
+    "colorAHex": "FFEDCC",
+    "colorBHex": "D6F0D6",
+    "sceneCount": 4,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "edu-exam-tips",
+    "name": "Exam Tips & Motivation",
+    "subtitle": "Study tips and confidence boost",
+    "hindiHeadline": "परीक्षा टिप्स",
+    "headline": "Exam Tips for Toppers",
+    "sceneLines": [
+     "परीक्षा की तैयारी के टिप्स",
+     "Roz Thoda Padho, Revision Karo",
+     "Neend Poori, Mann Shaant",
+     "Tum Kar Sakte Ho!"
+    ],
+    "group": "Educational",
+    "isBirthday": false,
+    "icon": "target",
+    "colorAHex": "E6F5DB",
+    "colorBHex": "D1E6FF",
+    "sceneCount": 5,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-beat-slideshow",
+    "name": "Photo Slideshow Beat Sync",
+    "subtitle": "Fast photo cuts on every beat",
+    "hindiHeadline": "बीट पर यादें",
+    "headline": "School Days, Beat by Beat!",
+    "sceneLines": [
+     "बीट पर बदलती यादें!",
+     "1 • 2 • 3 — Smile!",
+     "Har Photo, Ek Kahani",
+     "Friends • Fun • School Life",
+     "Ye Pal Phir Nahi Aayenge",
+     "Keep Smiling, Keep Shining!",
+     "Best Days Ever!",
+     "Share the Happiness!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "waveform.path.ecg",
+    "colorAHex": "0D0529",
+    "colorBHex": "D91A73",
+    "sceneCount": 8,
+    "musicTrackID": "birthday-reel"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-text-pop",
+    "name": "Text Pop Lyrics Style",
+    "subtitle": "Words pop in line by line",
+    "hindiHeadline": "पढ़ाई भी, मस्ती भी",
+    "headline": "Padhai Bhi, Masti Bhi!",
+    "sceneLines": [
+     "Subah ki assembly",
+     "Doston ke saath hasi",
+     "Class mein nayi seekh",
+     "Ground mein full energy",
+     "Teacher ka pyaar",
+     "Har din ek naya rang",
+     "Ye hai hamari school life!",
+     "Dil se Dev School!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "textformat.size.larger",
+    "colorAHex": "080D33",
+    "colorBHex": "00A6CC",
+    "sceneCount": 8,
+    "musicTrackID": "kids-dance"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-zoom-montage",
+    "name": "Zoom Transition Montage",
+    "subtitle": "Punchy zoom-in, zoom-out cuts",
+    "hindiHeadline": "ज़ूम इन स्कूल लाइफ",
+    "headline": "Zoom Into School Life!",
+    "sceneLines": [
+     "ज़ूम करो, मज़ा देखो!",
+     "Close-Up Smiles!",
+     "Action • Energy • Fun",
+     "Har Pal Superhit",
+     "Winners in Every Frame",
+     "Feel the Energy!",
+     "School Life Rocks!",
+     "Watch Till the End!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "magnifyingglass.circle.fill",
+    "colorAHex": "051438",
+    "colorBHex": "F2730D",
+    "sceneCount": 8,
+    "musicTrackID": "race-to-win"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-film-strip",
+    "name": "Film Strip Memories",
+    "subtitle": "Cinema strip photo memories",
+    "hindiHeadline": "यादों की फिल्म",
+    "headline": "Our School Film",
+    "sceneLines": [
+     "यादों की फिल्म शुरू!",
+     "Scene 1: Subah ki Muskurahat",
+     "Scene 2: Doston ka Saath",
+     "Scene 3: Class ki Masti",
+     "Scene 4: Ground ki Jeet",
+     "Scene 5: Teacher ka Aashirwad",
+     "Har Frame Ek Yaad",
+     "The End… Ya Nayi Shuruaat?"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "film.stack.fill",
+    "colorAHex": "140F0D",
+    "colorBHex": "73471F",
+    "sceneCount": 8,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-neon-glow",
+    "name": "Neon Glow Reel",
+    "subtitle": "Glowing neon frames & stickers",
+    "hindiHeadline": "चमको सितारों की तरह",
+    "headline": "Glow Like a Star!",
+    "sceneLines": [
+     "चमको सितारों की तरह!",
+     "Neon Lights, Bright Smiles",
+     "School Stars on Fire!",
+     "Energy Full, Tension Null",
+     "Dance • Play • Shine",
+     "Har Pal Glowing",
+     "Superstar Students!",
+     "Keep Glowing!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "sparkles.rectangle.stack.fill",
+    "colorAHex": "05031A",
+    "colorBHex": "400573",
+    "sceneCount": 8,
+    "musicTrackID": "birthday-bash"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-retro-vhs",
+    "name": "Retro VHS School Days",
+    "subtitle": "Old camcorder school memories",
+    "hindiHeadline": "स्कूल के सुनहरे दिन",
+    "headline": "School Days Rewind",
+    "sceneLines": [
+     "पुरानी यादें, नया अंदाज़",
+     "REC ● School Memories",
+     "Woh Classroom, Woh Dosti",
+     "Tiffin Break ki Masti",
+     "Annual Day ki Taiyaari",
+     "Teacher ki Daant, Pyaar ke Saath",
+     "Golden Days Forever",
+     "Rewind • Replay • Smile"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "video.fill",
+    "colorAHex": "1A142E",
+    "colorBHex": "8C4073",
+    "sceneCount": 8,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-split-collage",
+    "name": "Split Screen Collage",
+    "subtitle": "Two moments side by side",
+    "hindiHeadline": "दोगुनी मस्ती",
+    "headline": "Double the Fun!",
+    "sceneLines": [
+     "दोगुनी मस्ती, दोगुनी यादें!",
+     "Padhai + Khel = Perfect Day",
+     "Do Pal, Ek Kahani",
+     "Left Smile, Right Style!",
+     "Friends on Both Sides",
+     "Har Frame Mein Energy",
+     "School Life, Double Dhamaka!",
+     "Best Moments Together!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "rectangle.split.2x1.fill",
+    "colorAHex": "0073B2",
+    "colorBHex": "E6408C",
+    "sceneCount": 8,
+    "musicTrackID": "holi-dhamal"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-countdown",
+    "name": "Countdown Top Moments",
+    "subtitle": "Top moments countdown reveal",
+    "hindiHeadline": "टॉप स्कूल मोमेंट्स",
+    "headline": "Top School Moments!",
+    "sceneLines": [
+     "सबसे बेहतरीन पल आ रहे हैं!",
+     "Taiyaar Ho Jao…",
+     "Energy Badhti Ja Rahi Hai!",
+     "Ye Pal Bhoolna Mushkil",
+     "Doston ke Saath Dhamaka",
+     "Jeet ka Jashn!",
+     "Number One Moment!",
+     "Ye Thi Hamari Best Reel!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "timer.circle.fill",
+    "colorAHex": "0A0824",
+    "colorBHex": "CC8C0D",
+    "sceneCount": 8,
+    "musicTrackID": "champion-spirit"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-admission-hook",
+    "name": "Admission Hook Reel",
+    "subtitle": "3-second hook, seats filling fast",
+    "hindiHeadline": "प्रवेश शुरू — जल्दी करो!",
+    "headline": "Admissions Open — Seats Filling Fast!",
+    "sceneLines": [
+     "रुको! ये मौका मत छोड़ो!",
+     "Play Group to Class 12",
+     "Smart Classes • Activity Learning",
+     "Safe Campus, Caring Teachers",
+     "Limited Seats — Jaldi Karo!",
+     "Aaj Hi Admission Lo!",
+     "Future Yahi Se Shuru Hota Hai",
+     "Dev School, Taranagar"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "megaphone.fill",
+    "colorAHex": "051A59",
+    "colorBHex": "F2A60D",
+    "sceneCount": 8,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-first-day",
+    "name": "First Day of School Reel",
+    "subtitle": "New bag, new friends, big smiles",
+    "hindiHeadline": "स्कूल का पहला दिन",
+    "headline": "My First Day at School!",
+    "sceneLines": [
+     "नया बैग, नई मुस्कान!",
+     "Pehla Kadam, Bada Sapna",
+     "Naye Dost, Nayi Duniya",
+     "Teacher ka Pyaar Bhara Swagat",
+     "Class Mein Pehli Seekh",
+     "Tiffin Break ki Masti",
+     "School is So Much Fun!",
+     "Yaadein Shuru Ho Gayi!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "backpack.fill",
+    "colorAHex": "008CBF",
+    "colorBHex": "FABF1A",
+    "sceneCount": 8,
+    "musicTrackID": "happy-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-morning-assembly",
+    "name": "Morning Assembly Reel",
+    "subtitle": "Prayer, pledge and positive start",
+    "hindiHeadline": "सुबह की सभा",
+    "headline": "Good Morning, School!",
+    "sceneLines": [
+     "सुप्रभात! नया दिन, नई ऊर्जा",
+     "Prarthana se Shuruaat",
+     "Suvichar of the Day",
+     "Discipline • Respect • Values",
+     "Ek Saath, Ek Awaaz",
+     "Padhai ke Liye Taiyaar!",
+     "Positive Vibes Only",
+     "Aaj Kuch Bada Karenge!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "0D2673",
+    "colorBHex": "FA991A",
+    "sceneCount": 8,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-annual-day-dance",
+    "name": "Annual Day Dance Reel",
+    "subtitle": "Stage lights and star performances",
+    "hindiHeadline": "वार्षिक उत्सव धमाका",
+    "headline": "Annual Day — Stars on Stage!",
+    "sceneLines": [
+     "स्टेज पर सितारे चमके!",
+     "Dance • Drama • Dhamaka",
+     "Practice ka Rang Laya",
+     "Taali Bajao, Josh Badhao!",
+     "Har Performance Superhit",
+     "Parents ki Aankhon mein Garv",
+     "Ye Raat Yaad Rahegi",
+     "Bravo, Young Stars!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "music.mic",
+    "colorAHex": "400573",
+    "colorBHex": "F2338C",
+    "sceneCount": 8,
+    "musicTrackID": "party-dhol"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-sports-day",
+    "name": "Sports Day Energy Reel",
+    "subtitle": "Race, relay and victory moments",
+    "hindiHeadline": "खेल दिवस जोश",
+    "headline": "Sports Day — Run to Win!",
+    "sceneLines": [
+     "दौड़ो, जीतो, चमको!",
+     "Ready • Set • Go!",
+     "Team Spirit Full Power",
+     "Har Kadam Jeet ki Ore",
+     "Medal ke Liye Josh",
+     "Champions Yahi Bante Hain",
+     "Khelo Dil Se!",
+     "Victory is Ours!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "figure.run",
+    "colorAHex": "007340",
+    "colorBHex": "F2BF0D",
+    "sceneCount": 8,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-science-expo",
+    "name": "Science Exhibition Reel",
+    "subtitle": "Experiments, models and young inventors",
+    "hindiHeadline": "विज्ञान प्रदर्शनी",
+    "headline": "Young Scientists in Action!",
+    "sceneLines": [
+     "छोटे वैज्ञानिक, बड़े प्रयोग!",
+     "Soch • Samjho • Banao",
+     "Science is Magic with Logic",
+     "Models jo Sabko Hairan Karein",
+     "Sawaal Poochho, Jawab Dhoondho",
+     "Innovation Starts Here",
+     "Future Inventors!",
+     "Proud of Our Students!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "flask.fill",
+    "colorAHex": "053366",
+    "colorBHex": "00CCB2",
+    "sceneCount": 8,
+    "musicTrackID": "bright-future"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-result-topper",
+    "name": "Result Day Topper Reel",
+    "subtitle": "Marks reveal and celebration",
+    "hindiHeadline": "परिणाम दिवस",
+    "headline": "Result Day — Toppers Shine!",
+    "sceneLines": [
+     "मेहनत रंग लाई!",
+     "Topper ki Shaan",
+     "Marks Bole, Mehnat Boli",
+     "Parents ka Garv",
+     "Teacher ki Khushi",
+     "Agla Lakshya Aur Bada",
+     "Keep Shining, Champions!",
+     "Success Party Time!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "1A0D59",
+    "colorBHex": "E6A60D",
+    "sceneCount": 8,
+    "musicTrackID": "result-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-farewell",
+    "name": "Farewell Memories Reel",
+    "subtitle": "Goodbye with tears and smiles",
+    "hindiHeadline": "विदाई की यादें",
+    "headline": "Farewell — Yaadein Hamesha Rahengi",
+    "sceneLines": [
+     "विदाई है, पर दिल जुड़े रहेंगे",
+     "Woh Classroom, Woh Dosti",
+     "Teacher ka Aashirwad Saath Hai",
+     "Hasna, Rona, Sab Yaad Aayega",
+     "Nayi Manzil, Naye Sapne",
+     "All the Best, Seniors!",
+     "School Tumhe Miss Karega",
+     "Phir Milenge!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "heart.fill",
+    "colorAHex": "261459",
+    "colorBHex": "D9598C",
+    "sceneCount": 8,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-picnic-trip",
+    "name": "School Picnic Reel",
+    "subtitle": "Trip fun, games and group photos",
+    "hindiHeadline": "स्कूल पिकनिक",
+    "headline": "School Picnic — Full Masti!",
+    "sceneLines": [
+     "चलो घूमने चलें!",
+     "Bus Mein Gaane, Doston ke Saath",
+     "Games • Khana • Hasi",
+     "Nature ke Beech Masti",
+     "Group Photo Time!",
+     "Yaadon ka Khazana",
+     "Best Day with Best Friends",
+     "Phir Kab Chalenge?"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "bus.fill",
+    "colorAHex": "008059",
+    "colorBHex": "F2CC26",
+    "sceneCount": 8,
+    "musicTrackID": "picnic-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "reel-graduation",
+    "name": "Graduation Cap Throw Reel",
+    "subtitle": "Caps in the air, dreams ahead",
+    "hindiHeadline": "दीक्षांत समारोह",
+    "headline": "Graduation Day — We Did It!",
+    "sceneLines": [
+     "टोपी उड़ी, सपने उड़े!",
+     "Saalon ki Mehnat Rang Layi",
+     "Degree Haath Mein, Garv Dil Mein",
+     "Teachers ka Dhanyavaad",
+     "Doston ko Gale Lagao",
+     "Nayi Duniya Bulati Hai",
+     "Once a Student, Always Family",
+     "Congratulations, Graduates!"
+    ],
+    "group": "Trendy Reels",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "08144C",
+    "colorBHex": "D9A61A",
+    "sceneCount": 8,
+    "musicTrackID": "grand-entry"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-announcement",
+    "name": "Bold Announcement Poster",
+    "subtitle": "Big bold notice poster video",
+    "hindiHeadline": "महत्वपूर्ण सूचना",
+    "headline": "IMPORTANT ANNOUNCEMENT!",
+    "sceneLines": [
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Campus",
+     "Sabhi Chhatra-Chhatraon ke Liye Suchna",
+     "Kripya Samay par Upasthit Hon",
+     "Dhanyavaad!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "megaphone.fill",
+    "colorAHex": "D91A26",
+    "colorBHex": "FA8C0D",
+    "sceneCount": 5,
+    "musicTrackID": "dream-big"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-invitation",
+    "name": "Event Invitation Poster",
+    "subtitle": "Colourful invitation poster video",
+    "hindiHeadline": "आप सादर आमंत्रित हैं",
+    "headline": "YOU ARE INVITED!",
+    "sceneLines": [
+     "Aapka Hardik Swagat Hai!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Ground",
+     "Parivaar Sahit Padhaarein",
+     "Aapki Upasthiti Hamara Samman Hai"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "envelope.open.fill",
+    "colorAHex": "731ABF",
+    "colorBHex": "F24C8C",
+    "sceneCount": 5,
+    "musicTrackID": "grand-entry"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-admission-flyer",
+    "name": "Admission Flyer Video",
+    "subtitle": "Admission flyer poster video",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "ADMISSIONS OPEN!",
+    "sceneLines": [
+     "Session 2027–28",
+     "Play Group to Class 12",
+     "📅 Admission Date: __________",
+     "📍 Dev School, Taranagar",
+     "Limited Seats — Jaldi Karein!",
+     "📞 Sampark: 9413724900"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "F2A60D",
+    "sceneCount": 5,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-sports",
+    "name": "Sports Day Poster",
+    "subtitle": "Energetic sports poster video",
+    "hindiHeadline": "खेल दिवस",
+    "headline": "SPORTS DAY!",
+    "sceneLines": [
+     "Run • Jump • Win!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Ground",
+     "Khel Bhaavna ke Saath Khelein",
+     "Champions ko Badhai!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "057340",
+    "colorBHex": "F2BF0D",
+    "sceneCount": 5,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-science-fair",
+    "name": "Science Fair Poster",
+    "subtitle": "Science exhibition poster video",
+    "hindiHeadline": "विज्ञान मेला",
+    "headline": "SCIENCE FAIR!",
+    "sceneLines": [
+     "Naye Prayog, Nayi Soch!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Hall",
+     "Students ke Models Dekhein",
+     "Vigyaan mein Bhavishya Hai!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "flask.fill",
+    "colorAHex": "0559B2",
+    "colorBHex": "0DBFA6",
+    "sceneCount": 5,
+    "musicTrackID": "never-give-up"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-annual-invite",
+    "name": "Annual Day Invitation",
+    "subtitle": "Annual function invitation poster",
+    "hindiHeadline": "वार्षिकोत्सव निमंत्रण",
+    "headline": "ANNUAL DAY 2027",
+    "sceneLines": [
+     "Vaarsikotsav mein Aapka Swagat Hai!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Campus",
+     "Dance • Music • Drama",
+     "Parivaar Sahit Padhaarein!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "590D73",
+    "colorBHex": "E69914",
+    "sceneCount": 5,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-holiday-notice",
+    "name": "Holiday Notice Poster",
+    "subtitle": "Holiday notice poster video",
+    "hindiHeadline": "अवकाश सूचना",
+    "headline": "HOLIDAY NOTICE",
+    "sceneLines": [
+     "School mein Avkaash Rahega",
+     "📅 From: __________",
+     "📅 To: __________",
+     "School Phir Khulega: __________",
+     "Ghar par Surakshit Rahein",
+     "Padhai Jaari Rakhein!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "calendar.badge.exclamationmark",
+    "colorAHex": "E6730D",
+    "colorBHex": "D92659",
+    "sceneCount": 4,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-achievement",
+    "name": "Achievement Certificate Poster",
+    "subtitle": "Certificate celebration poster",
+    "hindiHeadline": "उपलब्धि प्रमाण पत्र",
+    "headline": "CONGRATULATIONS!",
+    "sceneLines": [
+     "Certificate of Achievement",
+     "Naam: __________",
+     "Class: __________",
+     "Aapki Mehnat Rang Laayi!",
+     "School ko Aap par Garv Hai",
+     "Aise hi Aage Badhte Rahein!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "rosette",
+    "colorAHex": "8C610D",
+    "colorBHex": "06255C",
+    "sceneCount": 5,
+    "musicTrackID": "gold-medal"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-exam-schedule",
+    "name": "Exam Schedule Poster",
+    "subtitle": "Exam timetable notice poster",
+    "hindiHeadline": "परीक्षा समय सारणी",
+    "headline": "EXAM SCHEDULE",
+    "sceneLines": [
+     "Pariksha ki Tithi Dhyaan se Dekhein",
+     "📅 Exam Starts: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Campus",
+     "Admit Card Saath Laayein",
+     "All the Best, Students!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "calendar.badge.clock",
+    "colorAHex": "BF141F",
+    "colorBHex": "1A33A6",
+    "sceneCount": 5,
+    "musicTrackID": "dream-big"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-fee-notice",
+    "name": "Fee Notice Poster",
+    "subtitle": "Fee submission notice poster",
+    "hindiHeadline": "शुल्क सूचना",
+    "headline": "FEE NOTICE",
+    "sceneLines": [
+     "Kripya Shulk Samay par Jama Karein",
+     "📅 Last Date: __________",
+     "🕙 Office Time: __________",
+     "📍 Venue: School Office",
+     "Raseed Avashya Lein",
+     "Dhanyavaad!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "indianrupeesign.circle.fill",
+    "colorAHex": "05734C",
+    "colorBHex": "D9A60D",
+    "sceneCount": 5,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-cultural-fest",
+    "name": "Cultural Fest Poster",
+    "subtitle": "Dance music drama fest poster",
+    "hindiHeadline": "सांस्कृतिक उत्सव",
+    "headline": "CULTURAL FEST",
+    "sceneLines": [
+     "Dance • Music • Drama",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Ground",
+     "Rang-Biranga Karyakram",
+     "Sabhi Sadar Aamantrit Hain!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "music.note.list",
+    "colorAHex": "A6148C",
+    "colorBHex": "FA7314",
+    "sceneCount": 5,
+    "musicTrackID": "shaadi-dhol"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-drawing",
+    "name": "Drawing Competition Poster",
+    "subtitle": "Art competition poster video",
+    "hindiHeadline": "चित्रकला प्रतियोगिता",
+    "headline": "DRAWING COMPETITION",
+    "sceneLines": [
+     "Apni Kala Dikhaayein!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: Art Room",
+     "Rang aur Brush Saath Laayein",
+     "Best Artists ko Inaam!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "F27314",
+    "colorBHex": "26A6D9",
+    "sceneCount": 5,
+    "musicTrackID": "kids-dance"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-debate",
+    "name": "Debate Competition Poster",
+    "subtitle": "Speech and debate poster",
+    "hindiHeadline": "वाद-विवाद प्रतियोगिता",
+    "headline": "DEBATE COMPETITION",
+    "sceneLines": [
+     "Apni Baat, Apne Andaaz Mein!",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Hall",
+     "Vishay: __________",
+     "Vijetaon ko Puraskaar!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "text.bubble.fill",
+    "colorAHex": "143399",
+    "colorBHex": "BF1A40",
+    "sceneCount": 5,
+    "musicTrackID": "never-give-up"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-olympiad",
+    "name": "Olympiad Poster",
+    "subtitle": "Maths science olympiad poster",
+    "hindiHeadline": "ओलंपियाड",
+    "headline": "OLYMPIAD 2027",
+    "sceneLines": [
+     "Maths • Science • English",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Campus",
+     "Medal aur Certificate",
+     "Apni Pratibha Saabit Karein!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "function",
+    "colorAHex": "0D59BF",
+    "colorBHex": "1ABF8C",
+    "sceneCount": 5,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-winter-carnival",
+    "name": "Winter Carnival Poster",
+    "subtitle": "Fun fair carnival poster",
+    "hindiHeadline": "शीतकालीन मेला",
+    "headline": "WINTER CARNIVAL",
+    "sceneLines": [
+     "Games • Food • Fun",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Ground",
+     "Parivaar Sahit Aayein",
+     "Masti ka Din!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "snowflake",
+    "colorAHex": "1A73D9",
+    "colorBHex": "A640E6",
+    "sceneCount": 5,
+    "musicTrackID": "birthday-bash"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-alumni-meet",
+    "name": "Alumni Meet Poster",
+    "subtitle": "Old students reunion poster",
+    "hindiHeadline": "पूर्व छात्र सम्मेलन",
+    "headline": "ALUMNI MEET",
+    "sceneLines": [
+     "Purani Yaadein, Nayi Mulaqaat",
+     "📅 Date: __________",
+     "🕙 Time: __________",
+     "📍 Venue: School Campus",
+     "Batch: __________",
+     "Aapka Intezaar Rahega!"
+    ],
+    "group": "Poster Videos",
+    "isBirthday": false,
+    "icon": "person.3.fill",
+    "colorAHex": "592E0D",
+    "colorBHex": "D9991A",
+    "sceneCount": 5,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-admission",
+    "name": "Vector Admission Story",
+    "subtitle": "Real school photos invite you",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "Admission Open — Aao, Seekho, Badho!",
+    "sceneLines": [
+     "नमस्ते! हमारा स्कूल देखो",
+     "Play Group to Class 12",
+     "Smart Classes • Activity Learning",
+     "Safe Campus, Caring Teachers",
+     "Limited Seats — Jaldi Admission Lo!"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "person.3.fill",
+    "colorAHex": "051F61",
+    "colorBHex": "FAA60D",
+    "sceneCount": 6,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-assembly",
+    "name": "Vector Morning Assembly",
+    "subtitle": "Speaking students, prayer and pledge",
+    "hindiHeadline": "सुबह की सभा",
+    "headline": "Good Morning, Dev School!",
+    "sceneLines": [
+     "सुप्रभात! नया दिन, नई ऊर्जा",
+     "Prarthana aur Suvichar",
+     "Discipline • Respect • Values",
+     "Ek Saath, Ek Awaaz",
+     "Aaj Kuch Bada Karenge!"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "0D2E7A",
+    "colorBHex": "FA9E14",
+    "sceneCount": 6,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-classroom",
+    "name": "Vector Smart Classroom",
+    "subtitle": "Fun learning with real school photos",
+    "hindiHeadline": "स्मार्ट कक्षा",
+    "headline": "Learning is Fun Here!",
+    "sceneLines": [
+     "Padhai Mazedaar Hai!",
+     "Smart Class, Bright Future",
+     "Sawaal Poochho, Jawab Paao",
+     "Activity se Seekho",
+     "Har Bachcha Star Hai"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "book.fill",
+    "colorAHex": "0073A6",
+    "colorBHex": "33CC73",
+    "sceneCount": 6,
+    "musicTrackID": "happy-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-science",
+    "name": "Vector Science Magic",
+    "subtitle": "Experiments and curiosity",
+    "hindiHeadline": "विज्ञान का जादू",
+    "headline": "Science is Magic!",
+    "sceneLines": [
+     "विज्ञान का जादू देखो!",
+     "Experiment • Observe • Learn",
+     "Chhote Scientist, Bade Sapne",
+     "Curiosity hi Shakti Hai",
+     "Science Exhibition 2027"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "flask.fill",
+    "colorAHex": "1A338C",
+    "colorBHex": "00BFBF",
+    "sceneCount": 6,
+    "musicTrackID": "bright-future"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-sports",
+    "name": "Vector Sports Champions",
+    "subtitle": "Race, games and victory",
+    "hindiHeadline": "खेल चैंपियन",
+    "headline": "Run, Play, Win!",
+    "sceneLines": [
+     "खेलो और जीतो!",
+     "Team Spirit • Discipline",
+     "Har Kadam Jeet ki Ore",
+     "Champions Yahi Bante Hain",
+     "Sports Day Celebration"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "D9400D",
+    "colorBHex": "FAB20D",
+    "sceneCount": 6,
+    "musicTrackID": "sports-energy-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-art",
+    "name": "Vector Art & Colours",
+    "subtitle": "Drawing, craft and creativity",
+    "hindiHeadline": "कला और रंग",
+    "headline": "Colours of Creativity!",
+    "sceneLines": [
+     "रंगों की दुनिया!",
+     "Drawing • Craft • Music",
+     "Kalpana ko Pankh Do",
+     "Har Bachcha Kalakaar",
+     "Art Exhibition"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "9926BF",
+    "colorBHex": "FA73A6",
+    "sceneCount": 6,
+    "musicTrackID": "kids-playtime-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-result",
+    "name": "Vector Result Celebration",
+    "subtitle": "Toppers shine with confetti",
+    "hindiHeadline": "शानदार परिणाम",
+    "headline": "Shandaar Parinaam!",
+    "sceneLines": [
+     "बधाई हो, टॉपर्स!",
+     "Mehnat Rang Laayi",
+     "1st • 2nd • 3rd — Sab Champions",
+     "Parents aur Teachers ko Dhanyavaad",
+     "Agli Baar Aur Behtar!"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "0D408C",
+    "colorBHex": "F2BF1A",
+    "sceneCount": 6,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-teacher",
+    "name": "Vector Teachers Day",
+    "subtitle": "Students thank their teachers",
+    "hindiHeadline": "शिक्षक दिवस",
+    "headline": "Thank You, Teachers!",
+    "sceneLines": [
+     "धन्यवाद, गुरुजी!",
+     "Aapne Raah Dikhayi",
+     "Gyaan ka Deep Jalaya",
+     "Hum Hamesha Aabhari Rahenge",
+     "Happy Teachers Day"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "heart.fill",
+    "colorAHex": "8C1A73",
+    "colorBHex": "FA8C33",
+    "sceneCount": 6,
+    "musicTrackID": "guru-vandana"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-diwali",
+    "name": "Vector Diwali Diya",
+    "subtitle": "Animated diya and wishes",
+    "hindiHeadline": "शुभ दीपावली",
+    "headline": "Shubh Deepawali!",
+    "sceneLines": [
+     "दीपों का त्योहार!",
+     "Roshni, Khushi aur Samriddhi",
+     "Burai par Achhai ki Jeet",
+     "Parivaar ke Saath Jashn",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "lamp.desk.fill",
+    "colorAHex": "400D73",
+    "colorBHex": "FA990D",
+    "sceneCount": 6,
+    "musicTrackID": "diwali-dhamaka"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-holi",
+    "name": "Vector Holi Colours",
+    "subtitle": "Colour splash celebration",
+    "hindiHeadline": "होली की बधाई",
+    "headline": "Bura Na Mano, Holi Hai!",
+    "sceneLines": [
+     "रंग बरसे!",
+     "Gulaal, Pichkari aur Masti",
+     "Dosti ke Rang Gehrayein",
+     "Safe Holi, Happy Holi",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "paintbrush.fill",
+    "colorAHex": "E6338C",
+    "colorBHex": "1AB2D9",
+    "sceneCount": 6,
+    "musicTrackID": "holi-dhamal"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-rakhi",
+    "name": "Vector Raksha Bandhan",
+    "subtitle": "Brother-sister bond",
+    "hindiHeadline": "रक्षा बंधन",
+    "headline": "Rakhi ka Pyaar!",
+    "sceneLines": [
+     "रक्षा बंधन की बधाई!",
+     "Bhai-Behen ka Atut Bandhan",
+     "Pyaar, Suraksha aur Aashirwad",
+     "Mithaas Bhara Tyohar",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "gift.fill",
+    "colorAHex": "BF2659",
+    "colorBHex": "FAB226",
+    "sceneCount": 6,
+    "musicTrackID": "rakhi-bond"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-janmashtami",
+    "name": "Vector Janmashtami",
+    "subtitle": "Mor pankh and makhan masti",
+    "hindiHeadline": "जन्माष्टमी",
+    "headline": "Jai Shri Krishna!",
+    "sceneLines": [
+     "जन्माष्टमी की बधाई!",
+     "Mor Pankh, Bansuri aur Makhan",
+     "Natkhat Kanhaiya ki Leela",
+     "Prem aur Bhakti ka Sangam",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "0D3399",
+    "colorBHex": "F2BF26",
+    "sceneCount": 6,
+    "musicTrackID": "janmashtami"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-national",
+    "name": "Vector Tiranga Pride",
+    "subtitle": "Republic and Independence Day",
+    "hindiHeadline": "जय हिन्द",
+    "headline": "Jai Hind!",
+    "sceneLines": [
+     "जय हिन्द!",
+     "Tirange ki Shaan",
+     "Ekta • Deshbhakti • Garv",
+     "Veeron ko Naman",
+     "Dev School, Taranagar"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "flag.fill",
+    "colorAHex": "F2730D",
+    "colorBHex": "0D8C40",
+    "sceneCount": 6,
+    "musicTrackID": "desh-prem"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-yoga",
+    "name": "Vector Yoga Morning",
+    "subtitle": "Healthy body, calm mind",
+    "hindiHeadline": "योग दिवस",
+    "headline": "Yoga se Swasthya!",
+    "sceneLines": [
+     "योग करो, स्वस्थ रहो!",
+     "Shareer aur Mann ka Santulan",
+     "Roz Subah Yoga",
+     "Shanti aur Shakti",
+     "International Yoga Day"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "figure.yoga",
+    "colorAHex": "0D8C73",
+    "colorBHex": "A6D940",
+    "sceneCount": 6,
+    "musicTrackID": "yoga-morning"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-plantation",
+    "name": "Vector Green School",
+    "subtitle": "Plant a tree, save future",
+    "hindiHeadline": "वृक्षारोपण",
+    "headline": "Hara Bhara Bhavishya!",
+    "sceneLines": [
+     "एक पेड़ माँ के नाम!",
+     "Ped Lagao, Jeevan Bachao",
+     "Hariyali hi Khushhali",
+     "Hamara Green Campus",
+     "Paryavaran Diwas"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "leaf.fill",
+    "colorAHex": "0D7340",
+    "colorBHex": "73CC40",
+    "sceneCount": 6,
+    "musicTrackID": "gentle-wishes-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-farewell",
+    "name": "Vector Farewell Memories",
+    "subtitle": "Goodbye with smiles",
+    "hindiHeadline": "विदाई समारोह",
+    "headline": "Alvida, Doston!",
+    "sceneLines": [
+     "विदाई की घड़ी!",
+     "Yaadein Hamesha Saath Rahengi",
+     "Nayi Manzil, Naye Sapne",
+     "Teachers ka Aashirwad",
+     "All the Best, Champions!"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "paperplane.fill",
+    "colorAHex": "262673",
+    "colorBHex": "D959A6",
+    "sceneCount": 6,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-birthday",
+    "name": "Vector Birthday Party",
+    "subtitle": "Animated cake and balloons",
+    "hindiHeadline": "जन्मदिन मुबारक",
+    "headline": "Happy Birthday!",
+    "sceneLines": [
+     "जन्मदिन मुबारक!",
+     "Cake, Balloons aur Dhamaka",
+     "Doston ke Saath Masti",
+     "Wish Karo, Candle Bujhao",
+     "Keep Smiling, Little Star!"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": true,
+    "icon": "birthday.cake.fill",
+    "colorAHex": "F24C8C",
+    "colorBHex": "8C40F2",
+    "sceneCount": 6,
+    "musicTrackID": "birthday-bash"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-vector-newyear",
+    "name": "Vector New Year 2027",
+    "subtitle": "New hopes, new beginnings",
+    "hindiHeadline": "नव वर्ष 2027",
+    "headline": "Happy New Year 2027!",
+    "sceneLines": [
+     "नव वर्ष की बधाई!",
+     "Nayi Ummeed, Nayi Shuruaat",
+     "Sapne Sach Karne ka Saal",
+     "Khushi, Sehat aur Safalta",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "calendar.badge.clock",
+    "colorAHex": "1A1A80",
+    "colorBHex": "F2A61A",
+    "sceneCount": 6,
+    "musicTrackID": "royal-celebration-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-admission",
+    "name": "Real Photo Admission",
+    "subtitle": "Real-looking uniform students invite you",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "Admission Open 2027–28",
+    "sceneLines": [
+     "नमस्ते! हमारा स्कूल देखो",
+     "Play Group to Class 12",
+     "Smart Classes • Activity Learning",
+     "Safe Campus, Caring Teachers",
+     "Limited Seats — Jaldi Admission Lo!"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "person.2.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-assembly",
+    "name": "Real Photo Morning Assembly",
+    "subtitle": "Uniform students, prayer and pledge",
+    "hindiHeadline": "सुबह की सभा",
+    "headline": "Good Morning, Dev School!",
+    "sceneLines": [
+     "सुप्रभात! नया दिन, नई ऊर्जा",
+     "Prarthana aur Suvichar",
+     "Discipline • Respect • Values",
+     "Ek Saath, Ek Awaaz",
+     "Aaj Kuch Bada Karenge!"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-classroom",
+    "name": "Real Photo Smart Classroom",
+    "subtitle": "Happy students learning together",
+    "hindiHeadline": "स्मार्ट कक्षा",
+    "headline": "Learning is Fun Here!",
+    "sceneLines": [
+     "Padhai Mazedaar Hai!",
+     "Smart Class, Bright Future",
+     "Sawaal Poochho, Jawab Paao",
+     "Activity se Seekho",
+     "Har Bachcha Star Hai"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "book.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "happy-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-result",
+    "name": "Real Photo Result Stars",
+    "subtitle": "Toppers celebration with students",
+    "hindiHeadline": "शानदार परिणाम",
+    "headline": "Shandaar Parinaam!",
+    "sceneLines": [
+     "बधाई हो, टॉपर्स!",
+     "Mehnat Rang Laayi",
+     "Sab Champions Hain",
+     "Parents aur Teachers ko Dhanyavaad",
+     "Agli Baar Aur Behtar!"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "8A6508",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-sports",
+    "name": "Real Photo Sports Day",
+    "subtitle": "Champions in school uniform",
+    "hindiHeadline": "खेल दिवस",
+    "headline": "Run, Play, Win!",
+    "sceneLines": [
+     "खेलो और जीतो!",
+     "Team Spirit • Discipline",
+     "Har Kadam Jeet ki Ore",
+     "Champions Yahi Bante Hain",
+     "Sports Day Celebration"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-festival",
+    "name": "Real Photo Festival Wishes",
+    "subtitle": "Students bring festival greetings",
+    "hindiHeadline": "हार्दिक शुभकामनाएँ",
+    "headline": "Festival ki Shubhkamnayein!",
+    "sceneLines": [
+     "त्योहार की बधाई!",
+     "Khushi, Roshni aur Samriddhi",
+     "Parivaar ke Saath Jashn",
+     "Dev School ki Shubhkamnayein",
+     "Muskaan Hamesha Bani Rahe"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-campus",
+    "name": "Real Photo Campus Life",
+    "subtitle": "Our students, our pride",
+    "hindiHeadline": "हमारा विद्यालय",
+    "headline": "Hamara School, Hamari Shaan!",
+    "sceneLines": [
+     "हमारे विद्यार्थी, हमारी शान!",
+     "Safe aur Sundar Campus",
+     "Khel, Kala aur Padhai",
+     "Har Din Nayi Seekh",
+     "Dev School, Taranagar"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "building.columns.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "real-photo-farewell",
+    "name": "Real Photo Farewell",
+    "subtitle": "Goodbye memories with friends",
+    "hindiHeadline": "विदाई समारोह",
+    "headline": "Alvida, Doston!",
+    "sceneLines": [
+     "विदाई की घड़ी!",
+     "Yaadein Hamesha Saath Rahengi",
+     "Nayi Manzil, Naye Sapne",
+     "Teachers ka Aashirwad",
+     "All the Best, Champions!"
+    ],
+    "group": "Real Photo",
+    "isBirthday": false,
+    "icon": "paperplane.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-monthly-test",
+    "name": "Ready Monthly Test",
+    "subtitle": "Ground mein monthly test — photo ready hai",
+    "hindiHeadline": "मासिक परीक्षा",
+    "headline": "Monthly Test Chal Raha Hai!",
+    "sceneLines": [
+     "कागज़ पर सिर झुकाए ये बच्चे…",
+     "Kal Sir Uthakar Jeene ki Taiyaari Mein Hain",
+     "Mehnat • Discipline • Safalta",
+     "Dev School, Taranagar"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "pencil.and.list.clipboard",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-ground-test",
+    "name": "Ready Ground Test Day",
+    "subtitle": "Tiles wale ground par exam — ready photos",
+    "hindiHeadline": "परीक्षा दिवस",
+    "headline": "Exam Day at Dev School!",
+    "sceneLines": [
+     "Ground Mein Baithkar Test",
+     "Har Bachcha Poori Mehnat Mein",
+     "Teachers ki Dekh-Rekh",
+     "All the Best, Champions!"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "square.grid.3x3.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "champion-spirit"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-assembly",
+    "name": "Ready Morning Assembly",
+    "subtitle": "Purple dress assembly — ready photos",
+    "hindiHeadline": "सुबह की सभा",
+    "headline": "Subah ki Sabha!",
+    "sceneLines": [
+     "सुप्रभात, देव स्कूल!",
+     "Prarthana • Suvichar • Anushasan",
+     "Ek Saath, Ek Awaaz",
+     "Naya Din, Nayi Energy"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "morning-assembly-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-admission",
+    "name": "Ready Admission Promo",
+    "subtitle": "Blue building + students — bina upload",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "Admission Open 2027–28",
+    "sceneLines": [
+     "प्रवेश प्रारंभ!",
+     "Play Group to Class 12",
+     "Smart Classes • Safe Campus",
+     "Limited Seats — Aaj Hi Aayein!"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-campus",
+    "name": "Ready Campus Tour",
+    "subtitle": "Building, ground, entrance — ready photos",
+    "hindiHeadline": "हमारा विद्यालय",
+    "headline": "Hamara School, Hamari Shaan!",
+    "sceneLines": [
+     "हमारा विद्यालय",
+     "Sundar Building, Bada Ground",
+     "Khel • Kala • Padhai",
+     "Dev School, Taranagar"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "building.columns.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-sports",
+    "name": "Ready Sports & Games",
+    "subtitle": "Ground games + podium — ready photos",
+    "hindiHeadline": "खेल दिवस",
+    "headline": "Khelo Aur Jeeto!",
+    "sceneLines": [
+     "खेल दिवस",
+     "Team Spirit • Discipline",
+     "Champions Yahi Bante Hain",
+     "Medal Winners ko Badhai!"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-result",
+    "name": "Ready Result Celebration",
+    "subtitle": "Entrance podium toppers — ready photos",
+    "hindiHeadline": "शानदार परिणाम",
+    "headline": "Shandaar Parinaam!",
+    "sceneLines": [
+     "बधाई हो, टॉपर्स!",
+     "Mehnat Rang Laayi",
+     "Podium Par Hamare Stars",
+     "Parents-Teachers ko Dhanyavaad"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "8A6508",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-uniform",
+    "name": "Ready Uniform Pride",
+    "subtitle": "Check shirt + purple dress — ready photos",
+    "hindiHeadline": "हमारी ड्रेस",
+    "headline": "Hamari Dress, Hamari Pehchan!",
+    "sceneLines": [
+     "हमारी ड्रेस, हमारी शान",
+     "Regular: Check Shirt, Blue Pant",
+     "Budh-Shani: Purple T-Shirt, Black Pant",
+     "Discipline Har Din"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "person.2.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "school-pride-march"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-staff",
+    "name": "Ready Our Teachers",
+    "subtitle": "Staff group photo — ready template",
+    "hindiHeadline": "हमारे शिक्षक",
+    "headline": "Hamare Shikshak, Hamari Taakat!",
+    "sceneLines": [
+     "हमारे शिक्षक",
+     "Anubhavi aur Samarpit Team",
+     "Har Bachche Par Dhyaan",
+     "Dev School Parivaar"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "person.3.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "guru-vandana"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ready-festival",
+    "name": "Ready Festival Wishes",
+    "subtitle": "School photos ke saath shubhkamnayein",
+    "hindiHeadline": "हार्दिक शुभकामनाएँ",
+    "headline": "Tyohar ki Shubhkamnayein!",
+    "sceneLines": [
+     "हार्दिक शुभकामनाएँ",
+     "Khushi, Roshni aur Samriddhi",
+     "Dev School ki Ore Se Badhai",
+     "Muskaan Hamesha Bani Rahe"
+    ],
+    "group": "Ready School",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-admission",
+    "name": "Modern Admission 2027",
+    "subtitle": "Bold gradient admission reel",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "Admission Open!",
+    "sceneLines": [
+     "प्रवेश प्रारंभ",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "graduationcap.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-assembly",
+    "name": "Modern Morning Vibes",
+    "subtitle": "Sunrise gradient assembly",
+    "hindiHeadline": "सुप्रभात",
+    "headline": "Good Morning!",
+    "sceneLines": [
+     "सुप्रभात",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "sunrise.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "morning-energy"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-classroom",
+    "name": "Modern Smart Class",
+    "subtitle": "Glassmorphism classroom",
+    "hindiHeadline": "स्मार्ट कक्षा",
+    "headline": "Smart Learning",
+    "sceneLines": [
+     "स्मार्ट कक्षा",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "laptopcomputer",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "happy-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-result",
+    "name": "Modern Result Blast",
+    "subtitle": "Confetti topper celebration",
+    "hindiHeadline": "शानदार परिणाम",
+    "headline": "Result Blast!",
+    "sceneLines": [
+     "शानदार परिणाम",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-sports",
+    "name": "Modern Sports Energy",
+    "subtitle": "Dynamic diagonal sports",
+    "hindiHeadline": "खेल दिवस",
+    "headline": "Run Play Win!",
+    "sceneLines": [
+     "खेल दिवस",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-science",
+    "name": "Modern Science Lab",
+    "subtitle": "Neon science vibes",
+    "hindiHeadline": "विज्ञान दिवस",
+    "headline": "Science Magic!",
+    "sceneLines": [
+     "विज्ञान दिवस",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "flask.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "dream-big"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-art",
+    "name": "Modern Art Splash",
+    "subtitle": "Colour splash creativity",
+    "hindiHeadline": "कला दिवस",
+    "headline": "Art & Colours!",
+    "sceneLines": [
+     "कला दिवस",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "kids-dance"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-festival",
+    "name": "Modern Festival Glow",
+    "subtitle": "Golden festival glow",
+    "hindiHeadline": "हार्दिक शुभकामनाएँ",
+    "headline": "Festival Wishes!",
+    "sceneLines": [
+     "हार्दिक शुभकामनाएँ",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-teacher",
+    "name": "Modern Teacher Tribute",
+    "subtitle": "Elegant gold tribute",
+    "hindiHeadline": "शिक्षक दिवस",
+    "headline": "Thank You Teachers!",
+    "sceneLines": [
+     "शिक्षक दिवस",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "person.crop.circle.badge.checkmark",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "guru-vandana"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-farewell",
+    "name": "Modern Farewell Film",
+    "subtitle": "Cinematic memories film",
+    "hindiHeadline": "विदाई समारोह",
+    "headline": "Alvida Doston!",
+    "sceneLines": [
+     "विदाई समारोह",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "film.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-campus",
+    "name": "Modern Campus Reel",
+    "subtitle": "Fast-cut campus tour",
+    "hindiHeadline": "हमारा विद्यालय",
+    "headline": "Our Campus!",
+    "sceneLines": [
+     "हमारा विद्यालय",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "building.columns.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "modern-best-newyear",
+    "name": "Modern New Year Party",
+    "subtitle": "2027 countdown party",
+    "hindiHeadline": "नव वर्ष 2027",
+    "headline": "Happy New Year 2027!",
+    "sceneLines": [
+     "नव वर्ष 2027",
+     "Dev School, Taranagar",
+     "Modern • Premium • Best",
+     "Shiksha | Sanskar | Safalta"
+    ],
+    "group": "Premium Modern",
+    "isBirthday": false,
+    "icon": "party.popper.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "royal-celebration-v2"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "bday-fun",
+    "name": "Happy Birthday",
+    "subtitle": "Fun confetti celebration video",
+    "hindiHeadline": "",
+    "headline": "Happy Birthday!",
+    "sceneLines": [
+     "Hip Hip Hooray!",
+     "Cake, Balloons & Lots of Fun",
+     "Wishing You a Super Day",
+     "Keep Smiling, Little Star!"
+    ],
+    "group": "Birthday",
+    "isBirthday": true,
+    "icon": "party.popper.fill",
+    "colorAHex": "F24C8C",
+    "colorBHex": "8C40F2",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "bday-invite",
+    "name": "Birthday Invitation",
+    "subtitle": "Invite friends with date & venue",
+    "hindiHeadline": "",
+    "headline": "You Are Invited!",
+    "sceneLines": [
+     "Join Us for a Birthday Party",
+     "Games • Cake • Music",
+     "Lots of Fun Awaits You",
+     "Please Come & Celebrate With Us!"
+    ],
+    "group": "Birthday",
+    "isBirthday": true,
+    "icon": "envelope.open.fill",
+    "colorAHex": "1AB2CC",
+    "colorBHex": "3373F2",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "bday-milestone",
+    "name": "My Birthday Milestone",
+    "subtitle": "Turning 1, 5, 10… age celebration",
+    "hindiHeadline": "",
+    "headline": "I Am Turning 5!",
+    "sceneLines": [
+     "Five Years of Cuteness",
+     "Growing Up So Fast",
+     "Thank You for All the Love",
+     "Happy Birthday to Me!"
+    ],
+    "group": "Birthday",
+    "isBirthday": true,
+    "icon": "birthday.cake.fill",
+    "colorAHex": "F2991A",
+    "colorBHex": "E63366",
+    "sceneCount": 5
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "bday-wishes",
+    "name": "Birthday Wishes",
+    "subtitle": "Wishes from school & family",
+    "hindiHeadline": "",
+    "headline": "Birthday Wishes",
+    "sceneLines": [
+     "Wishing You Health & Happiness",
+     "May All Your Dreams Come True",
+     "With Love from Your School Family",
+     "Have a Wonderful Year Ahead!"
+    ],
+    "group": "Birthday",
+    "isBirthday": true,
+    "icon": "gift.fill",
+    "colorAHex": "33BF73",
+    "colorBHex": "F2BF26",
+    "sceneCount": 4
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-admission",
+    "name": "Premium Poster Admission",
+    "subtitle": "Bold poster frame, footer strip",
+    "hindiHeadline": "प्रवेश प्रारंभ",
+    "headline": "Admission Open 2027–28",
+    "sceneLines": [
+     "प्रवेश प्रारंभ",
+     "Play Group to Class 12",
+     "Smart Classes • Safe Campus",
+     "Limited Seats — Aaj Hi Aayein!"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "rectangle.on.rectangle.angled.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "admission-open"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-diwali",
+    "name": "Premium Poster Diwali",
+    "subtitle": "Golden border festival poster",
+    "hindiHeadline": "शुभ दीपावली",
+    "headline": "Shubh Deepawali!",
+    "sceneLines": [
+     "शुभ दीपावली",
+     "Roshni, Khushi aur Samriddhi",
+     "Dev School ki Shubhkamnayein",
+     "Har Ghar Ujala Ho"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "sparkles",
+    "colorAHex": "591405",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "diwali-dhamaka"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-holi",
+    "name": "Premium Poster Holi",
+    "subtitle": "Colour splash poster frame",
+    "hindiHeadline": "होली की बधाई",
+    "headline": "Holi ki Badhai!",
+    "sceneLines": [
+     "होली की बधाई",
+     "Rang, Umang aur Muskaan",
+     "Surakshit Holi Khelein",
+     "Dev School Parivaar"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "paintpalette.fill",
+    "colorAHex": "8C0D73",
+    "colorBHex": "F2730D",
+    "sceneCount": 6,
+    "musicTrackID": "holi-dhamal"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-rakhi",
+    "name": "Premium Poster Rakhi",
+    "subtitle": "Elegant rakhi poster border",
+    "hindiHeadline": "रक्षा बंधन",
+    "headline": "Raksha Bandhan!",
+    "sceneLines": [
+     "रक्षा बंधन",
+     "Bhai-Behen ka Pyaar",
+     "Rakhi ka Tyohar Mubarak",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "heart.circle.fill",
+    "colorAHex": "730D26",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "rakhi-bond"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-janmashtami",
+    "name": "Premium Poster Janmashtami",
+    "subtitle": "Peacock-blue festival poster",
+    "hindiHeadline": "जन्माष्टमी",
+    "headline": "Shri Krishna Janmashtami!",
+    "sceneLines": [
+     "जन्माष्टमी",
+     "Jai Shri Krishna",
+     "Prem, Bhakti aur Anand",
+     "Dev School ki Badhai"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "moon.stars.fill",
+    "colorAHex": "052659",
+    "colorBHex": "0D7373",
+    "sceneCount": 6,
+    "musicTrackID": "janmashtami"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-republic",
+    "name": "Premium Poster 26 January",
+    "subtitle": "Tricolour poster frame",
+    "hindiHeadline": "गणतंत्र दिवस",
+    "headline": "Gantantra Diwas!",
+    "sceneLines": [
+     "गणतंत्र दिवस",
+     "Jai Hind, Jai Bharat",
+     "26 January ki Shubhkamnayein",
+     "Dev School, Taranagar"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "flag.fill",
+    "colorAHex": "D95905",
+    "colorBHex": "055926",
+    "sceneCount": 6,
+    "musicTrackID": "gantantra-diwas"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-result",
+    "name": "Premium Poster Result",
+    "subtitle": "Gold medal result poster",
+    "hindiHeadline": "शानदार परिणाम",
+    "headline": "Shandaar Parinaam!",
+    "sceneLines": [
+     "शानदार परिणाम",
+     "Badhai Ho Toppers!",
+     "Mehnat Rang Laayi",
+     "Parents-Teachers ko Dhanyavaad"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "medal.fill",
+    "colorAHex": "8A6508",
+    "colorBHex": "06255C",
+    "sceneCount": 6,
+    "musicTrackID": "topper-celebration"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-sports",
+    "name": "Premium Poster Sports Day",
+    "subtitle": "Dynamic sports poster frame",
+    "hindiHeadline": "खेल दिवस",
+    "headline": "Khel Diwas!",
+    "sceneLines": [
+     "खेल दिवस",
+     "Khelo, Jeeto, Chamko",
+     "Team Spirit • Discipline",
+     "Champions Yahi Bante Hain"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "trophy.fill",
+    "colorAHex": "0B3D91",
+    "colorBHex": "057340",
+    "sceneCount": 6,
+    "musicTrackID": "sports-day"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-teacher",
+    "name": "Premium Poster Teachers Day",
+    "subtitle": "Respectful gold poster",
+    "hindiHeadline": "शिक्षक दिवस",
+    "headline": "Shikshak Diwas!",
+    "sceneLines": [
+     "शिक्षक दिवस",
+     "Guru ko Pranam",
+     "Dhanyavaad, Teachers!",
+     "Dev School Parivaar"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "person.crop.circle.badge.checkmark",
+    "colorAHex": "06255C",
+    "colorBHex": "8A6508",
+    "sceneCount": 6,
+    "musicTrackID": "guru-vandana"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-annual",
+    "name": "Premium Poster Annual Day",
+    "subtitle": "Stage celebration poster",
+    "hindiHeadline": "वार्षिकोत्सव",
+    "headline": "Varshikotsav!",
+    "sceneLines": [
+     "वार्षिकोत्सव",
+     "Dance • Music • Talent",
+     "Hamare Stars Stage Par",
+     "Aapka Swagat Hai!"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "party.popper.fill",
+    "colorAHex": "4C0D73",
+    "colorBHex": "0B3D91",
+    "sceneCount": 6,
+    "musicTrackID": "grand-entry"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-newyear",
+    "name": "Premium Poster New Year",
+    "subtitle": "Golden new year poster",
+    "hindiHeadline": "नव वर्ष 2027",
+    "headline": "Nav Varsh 2027!",
+    "sceneLines": [
+     "नव वर्ष 2027",
+     "Nayi Umang, Naye Sapne",
+     "Safalta aur Sehat ki Kamna",
+     "Dev School ki Shubhkamnayein"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "calendar.badge.plus",
+    "colorAHex": "06255C",
+    "colorBHex": "731A8C",
+    "sceneCount": 6,
+    "musicTrackID": "shubhkamnayein"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-farewell",
+    "name": "Premium Poster Farewell",
+    "subtitle": "Memories poster frame",
+    "hindiHeadline": "विदाई समारोह",
+    "headline": "Vidai Samaroh!",
+    "sceneLines": [
+     "विदाई समारोह",
+     "Yaadein Hamesha Saath",
+     "All the Best, Champions!",
+     "Teachers ka Aashirwad"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "paperplane.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "592673",
+    "sceneCount": 6,
+    "musicTrackID": "farewell-memories"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-campus",
+    "name": "Premium Poster Campus",
+    "subtitle": "School pride poster frame",
+    "hindiHeadline": "हमारा विद्यालय",
+    "headline": "Hamara Vidyalaya!",
+    "sceneLines": [
+     "हमारा विद्यालय",
+     "Shiksha | Sanskar | Safalta",
+     "Safe Campus, Smart Classes",
+     "Dev School, Taranagar"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": false,
+    "icon": "building.columns.fill",
+    "colorAHex": "06255C",
+    "colorBHex": "1464C8",
+    "sceneCount": 6,
+    "musicTrackID": "campus-life"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "poster-premium-birthday",
+    "name": "Premium Poster Birthday",
+    "subtitle": "Party poster frame, photo ready",
+    "hindiHeadline": "जन्मदिन मुबारक",
+    "headline": "Janmdin Mubarak!",
+    "sceneLines": [
+     "जन्मदिन मुबारक",
+     "Khushi aur Cake ka Din",
+     "Dher Saari Shubhkamnayein",
+     "Party Time!"
+    ],
+    "group": "Premium Poster",
+    "isBirthday": true,
+    "icon": "birthday.cake.fill",
+    "colorAHex": "BF1A73",
+    "colorBHex": "F28C0D",
+    "sceneCount": 6,
+    "musicTrackID": "birthday-bash"
+   }
+  },
+  {
+   "version": 2,
+   "template": {
+    "id": "ota-swachh-school-drive",
+    "name": "Swachh School Drive",
+    "subtitle": "Cleanliness drive • New online template",
+    "hindiHeadline": "स्वच्छ विद्यालय अभियान",
+    "headline": "Swachh School, Sundar School",
+    "sceneLines": [
+     "Clean Campus, Healthy Students",
+     "Use Dustbins, Keep Classes Neat",
+     "Plant Trees, Save Water",
+     "Together We Keep Our School Shining"
+    ],
+    "group": "School Events",
+    "isBirthday": false,
+    "icon": "leaf.fill",
+    "colorAHex": "0B5D3B",
+    "colorBHex": "2E9E5B",
+    "designVariantRaw": "wave-modern",
+    "footerStyleNumber": 1,
+    "musicTrackID": "rise-and-shine-v2",
+    "createdAt": 820454400
+   }
+  }
+ ]
 }
